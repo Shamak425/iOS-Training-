@@ -1,14 +1,133 @@
-let bank1 = BankingApp()
-bank1.main()
+////-----LAb1-----
+//let reader="Mira"
+////reader  "Vijay"
+//
+//var pagesRead=12
+//pagesRead += 8
+//let dailyGoal = 25
+//let goalMet = pagesRead >= dailyGoal
+//
+//
+//print("Reader: \(reader)")
+//print("PAges today : \(pagesRead)")
+//print("Goal met : \(goalMet)" )
 
-//extension String{
-//    var wordCount: Int{
-//        split { $0.isWhitespace }.count
+
+
+
+////--------Lab 2:
+//let rawRating :String? = "anything"
+//if let text = rawRating, let rating = Int(text){
+//    print("Rating: \(rating) stars")
+//}else{
+//    print("Rating is missing or invalid")
+//}
+//
+//let fallback = rawRating ?? "No rating"
+//print(fallback)
+
+
+///------lab 3:
+//struct Progress{
+//    var pages = 0
+//    var pagesRead = 20
+//}
+//var first = Progress()
+//var second = first
+//second.pages = 10
+//print (first.pages, second.pages )
+//
+//second.pagesRead = 50
+//print (first.pagesRead, second.pagesRead )
+//
+//class Session{ var pages = 0}
+//let a = Session()
+//let b=a
+//b.pages = 10
+//print(a.pages, b.pages)
+
+
+
+//Example of Student using Struct
+//struct Student{
+//    var name: String
+//    var marks: Int = 30
+//
+//    init(name: String) {
+//        self.name = name
+//    }
+//
+//    func results() -> String{
+//        marks >= 40 ? "Pass" : "Fail"
 //    }
 //}
-//let note = "Swift reads clearly"
-//print(note.wordCount)
 //
+//var student1=Student(name:"Shama")
+//print(student1.name,student1.marks)
+//print(student1.results())
+//
+//var student2 = Student(name:"Teja")
+//print(student2.name)
+//
+
+
+
+
+//Example of BankAccount using class
+//class BankAccount{
+//    let holder: String
+//    var balance: Double
+//
+//    init(holder: String, balance: Double) {
+//        self.holder = holder
+//        self.balance = balance
+//    }
+//
+////    func deposit(_ amount: Double){
+////        guard amount > 0 else {return}
+////        balance += amount
+////    }
+//    func deposit(_ amount: Double){
+//        if (amount > 0){balance += amount }
+//            else { return }
+//    }
+//
+//}
+//
+//let ac1=BankAccount(holder: "Shama", balance: 200)
+//ac1.deposit(300)
+//print(ac1.holder ,ac1.balance)
+
+
+
+
+
+
+//Protocol Example
+//protocol Summarizable{
+//    var summary: String { get}
+//    var value: Int { get }
+//}
+//struct Book: Summarizable{
+//    let title: String
+//    var summary: String{"Book: \(title)"}
+//    var value = 12
+//}
+//
+//var book1=Book(title: "English")
+//print(book1.title)
+
+
+
+//Closure example
+//let names = ["mina","kai","bo"]
+//let sorted = names.sorted{left,right
+//    in left.count < right.count
+//}
+//
+//print(sorted)
+
+
 
 
 //Error Handling with do,try,catch
@@ -28,33 +147,6 @@ bank1.main()
 //
 //let positive = try! squareRootInput(4)
 //print(positive)
-
-
-
-//Closure example
-//let names = ["mina","kai","bo"]
-//let sorted = names.sorted{left,right
-//    in left.count < right.count
-//}
-//
-//print(sorted)
-
-
-
-
-//Protocol Example
-//protocol Summarizable{
-//    var summary: String { get}
-//    var value: Int { get }
-//}
-//struct Book: Summarizable{
-//    let title: String
-//    var summary: String{"Book: \(title)"}
-//    var value = 12
-//}
-//
-//var book1=Book(title: "English")
-//print(book1.title)
 
 
 
@@ -80,111 +172,64 @@ bank1.main()
 //print(book.summary)
 
 
-//Example of BankAccount using class
-//class BankAccount{
-//    let holder: String
-//    var balance: Double
-//    
-//    init(holder: String, balance: Double) {
-//        self.holder = holder
-//        self.balance = balance
-//    }
-//    
-////    func deposit(_ amount: Double){
-////        guard amount > 0 else {return}
-////        balance += amount
-////    }
-//    func deposit(_ amount: Double){
-//        if (amount > 0){balance += amount }
-//            else { return }
-//    }
-//
-//}
-//
-//let ac1=BankAccount(holder: "Shama", balance: 200)
-//ac1.deposit(300)
-//print(ac1.holder ,ac1.balance)
+//let bank1 = BankingApp()
+//bank1.main()
 
-
-
-//Example of Student using Struct
-//struct Student{
-//    var name: String
-//    var marks: Int = 30
-//
-//    init(name: String) {
-//        self.name = name
-//    }
-//    
-//    func results() -> String{
-//        marks >= 40 ? "Pass" : "Fail"
+//extension String{
+//    var wordCount: Int{
+//        split { $0.isWhitespace }.count
 //    }
 //}
-//
-//var student1=Student(name:"Shama")
-//print(student1.name,student1.marks)
-//print(student1.results())
-//
-//var student2 = Student(name:"Teja")
-//print(student2.name)
+//let note = "Swift reads clearly"
+//print(note.wordCount)
 //
 
 
+//let numbers = [1, 2, 3, 4, 5]
+//perfomOperations(arr: numbers)
 
-
-
-
-////------lab 3:
-//struct Progress{
-//    var pages = 0
-//    var pagesRead = 20
-//}
-//var first = Progress()
-//var second = first
-//second.pages = 10
-//print (first.pages, second.pages )
+//4.3: Trailing and escaping closure
 //
-//second.pagesRead = 50
-//print (first.pagesRead, second.pagesRead )
-//
-//class Session{ var pages = 0}
-//let a = Session()
-//let b=a
-//b.pages = 10
-//print(a.pages, b.pages)
-
-
-
-
-
-
-
-////--------Lab 2:
-//let rawRating :String? = "anything"
-//if let text = rawRating, let rating = Int(text){
-//    print("Rating: \(rating) stars")
-//}else{
-//    print("Rating is missing or invalid")
+//func calculate(_ a: Int, _ b: Int,
+//               using operation: (Int, Int)->Int) -> Int {
+//    operation(a,b)
 //}
 //
-//let fallback = rawRating ?? "No rating"
-//print(fallback)
+//let product = calculate(6,7){$0 * $1}
+//print(product)
 //
+//var savedCompletion: (() -> Void)?
+// 
+//func register(completion: @escaping () -> Void ) {
+//    savedCompletion = completion
+//}
 //
-//
-//
-//
-//
-////-----LAb1-----
-//let reader="Mira"
-////reader  "Vijay"
-//
-//var pagesRead=12
-//pagesRead += 8
-//let dailyGoal = 25
-//let goalMet = pagesRead >= dailyGoal
-//
-//
-//print("Reader: \(reader)")
-//print("PAges today : \(pagesRead)")
-//print("Goal met : \(goalMet)" )
+//register {
+//    print("this runs later")
+//}
+//savedCompletion?()
+
+
+
+//4.4 Capturing self and avoiding cycles
+
+class ScreenController {
+    var onFinish: (() -> Void)?
+    
+    func configure(){
+        onFinish = { [weak self] in
+            self?.finish()
+        }
+    }
+    
+    func finish(){
+        print("Finished")
+    }
+}
+
+let screen1 = ScreenController()
+screen1.configure()
+
+
+
+
