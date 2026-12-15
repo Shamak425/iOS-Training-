@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "E1F92CF0-3EF6-41CE-BC67-17E1FFEA5B65"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "967D2AB4-DD15-426F-9FB1-7C8AA5C537D9"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BankAccount/main.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "270"
+            endingLineNumber = "270"
+            landmarkName = "main()"
+            landmarkType = "9">
+            <Locations>
+               <Location
+                  uuid = "967D2AB4-DD15-426F-9FB1-7C8AA5C537D9 - c597378f677df8f6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "MyTool.main() -&gt; ()"
+                  moduleName = "MyTool"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/abdulraheemk/Desktop/iOS_Project/BankAccountManagement/BankAccount/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "270"
+                  endingLineNumber = "270">
+               </Location>
+               <Location
+                  uuid = "967D2AB4-DD15-426F-9FB1-7C8AA5C537D9 - 3e65d123fcfff237"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () throws -&gt; () in MyTool.main() -&gt; ()"
+                  moduleName = "MyTool"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/abdulraheemk/Desktop/iOS_Project/BankAccountManagement/BankAccount/main.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "271"
+                  endingLineNumber = "271">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

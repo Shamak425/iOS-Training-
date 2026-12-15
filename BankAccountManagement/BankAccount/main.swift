@@ -17,6 +17,7 @@ enum BankingError: Error {
     case insufficientBalance
     case accountAlreadyExists
     case sameAccountTransfer
+    case minimumBalanceNotMaintained
 }
 
 // 2. Protocol describing account behavior
@@ -56,6 +57,9 @@ class BankAccount: AccountOperations {
         guard amount <= balance else {
             throw BankingError.insufficientBalance
         }
+        guard accountType == .SAVINGS && balance - amount < 1000 else {
+            throw BankingError.minimumBalanceNotMaintained
+        }
         balance -= amount
     }
     
@@ -92,6 +96,10 @@ class AccountManager {
         }
         guard initialDeposit >= 0 else {
             throw BankingError.invalidAmount
+        }
+        
+        guard accountType != .SAVINGS && initialDeposit >= 1000 else{
+            throw BankingError.minimumBalanceNotMaintained
         }
         
         let account = BankAccount(
@@ -199,6 +207,8 @@ func printError(_ error: Error) {
         print("Error: Account already exists!")
     case BankingError.sameAccountTransfer:
         print("Error: Cannot transfer to the same account!")
+    case BankingError.minimumBalanceNotMaintained:
+        print("Erroe: Savings account must maintain balance of ₹1000")
     default:
         print("Unexpected error!")
     }
