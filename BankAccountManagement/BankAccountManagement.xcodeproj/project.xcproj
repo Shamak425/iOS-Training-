@@ -11,21 +11,8 @@
     ],
   },
   "files": [
+    { "kind": "folder", "path": "BankAccount", "target-membership": [ "MyTool" ] },
     {
-      "kind": "folder",
-      "path": "BankAccount",
-      "target-membership": [
-        "MyTool",
-      ],
-      "membership-exceptions": [
-        {
-          "target": "MyTool",
-          "exclusions": [
-            "TransactionType.swift",
-          ],
-        },
-      ],
-    }, {
       "kind": "group",
       "name": "Products",
       "children": [
