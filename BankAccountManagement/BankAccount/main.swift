@@ -57,7 +57,7 @@ class BankAccount: AccountOperations {
         guard amount <= balance else {
             throw BankingError.insufficientBalance
         }
-        guard accountType == .SAVINGS && balance - amount < 1000 else {
+        guard accountType != .SAVINGS || balance - amount >= 1000 else {
             throw BankingError.minimumBalanceNotMaintained
         }
         balance -= amount
@@ -98,7 +98,8 @@ class AccountManager {
             throw BankingError.invalidAmount
         }
         
-        guard accountType != .SAVINGS && initialDeposit >= 1000 else{
+        //CHECKING IF THE INITIAL DEPOSIT IS < 1000
+        guard accountType != .SAVINGS || initialDeposit >= 1000 else{
             throw BankingError.minimumBalanceNotMaintained
         }
         
