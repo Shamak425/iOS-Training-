@@ -1,6 +1,6 @@
 
 // 5. Account manager
-class AccountManager {
+class AccountManager{
     private var accounts: [Int: BankAccount] = [:]
     
     func createAccount(name: String, accountNumber: Int,
@@ -101,6 +101,14 @@ class AccountManager {
         }) {
             print("\(account.accountNumber) \(account.accountHolder)   \(account.accountType) \(account.balance.currency)")
         }
+    }
+    
+    func searchAccountByName(_ findName: String) -> [BankAccount]{
+        let searchResults = accounts.filter { account in
+            account.value.accountHolder.lowercased().contains(findName.lowercased())
+        }
+        
+        return Array(searchResults.values)
     }
 }
 

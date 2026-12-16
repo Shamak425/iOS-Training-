@@ -3,16 +3,8 @@ import Foundation
 import Foundation
 
 
-
-
-
-
-
-
-
 // 8. Main menu
 func main(){
-    print("MAIN FUNCTION STARTED")
     let bank = AccountManager()
     var isRunning = true
     
@@ -27,8 +19,9 @@ func main(){
     3. Deposit Money
     4. Withdraw Money
     5. Transfer Money
-    6. Display All Accounts
-    7. Exit
+    6. Search By Name
+    7. Display All Accounts
+    8. Exit
     Enter your choice:
     """)
         
@@ -41,7 +34,11 @@ func main(){
         switch option {
         case 1:
             print("Enter account holder name:")
-            let name = readLine() ?? ""
+            let name = (readLine() ?? "" )
+            if !validate(name){
+                print("Invalid name")
+            }
+            
             
             print("Enter account number:")
             guard let number = Int(readLine() ?? "") else {
@@ -137,11 +134,26 @@ func main(){
             }, completion: { success in
                 if success { print("Money transferred successfully!") }
             })
-            
+          
         case 6:
-            bank.displayAllAccounts()
+            print("Enter a name to search:")
+            let findName = (readLine() ?? "" )
+            if !validate(findName){
+                print("Invalid name")
+            }
+            
+            performTransaction(operation: {
+                let results = bank.searchAccountByName(findName)
+                for account in results{
+                    bank.displayAccount(account.accountNumber)
+                }
+            },completion: { success in
+                if success { print("Name Found!")}})
             
         case 7:
+            bank.displayAllAccounts()
+            
+        case 8:
             isRunning = false
             print("Thank you for using our banking application!")
             

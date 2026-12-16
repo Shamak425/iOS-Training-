@@ -67,29 +67,31 @@ class BankAccount: AccountOperations {
         print("Account \(accountNumber) released from memory")
     }
     
+    //addTransaction method which created a traction for each account when called
     func addTransaction(type: TransactionType, amount: Double) {
-
-            let transaction = Transaction(
-                id: UUID(),
-                type: type,
-                amount: amount,
-                date: Date()
-            )
-
-            transactions.append(transaction)
+        
+        let transaction = Transaction(
+            id: UUID(),
+            type: type,
+            amount: amount,
+            date: Date()
+        )
+        
+        transactions.append(transaction)
     }
     
+    //to display all the transaction of a account
     func displayTransactionHistory(){
         print("\n========== TRANSACTION HISTORY ==========")
-
-            for transaction in transactions {
-
-                print("Transaction ID : \(transaction.id)")
-                print("Type           : \(transaction.type.rawValue)")
-                print("Amount         : \(transaction.amount.currency)")
-                print("Date           : \(transaction.date)")
-
-                print("--------------------------------")
-            }
+        
+        for transaction in transactions {
+            
+            print("Transaction ID : \(transaction.id)")
+            print("Type           : \(transaction.type.rawValue)")
+            print("Amount         : \(transaction.amount.currency)")
+            print("Date           : \(transaction.date)")
+            
+            print("--------------------------------")
+        }
     }
 }
